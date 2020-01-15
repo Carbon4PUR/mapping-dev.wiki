@@ -1,6 +1,11 @@
 # Funktionierendes Beispiel
 
 
+Alle nötigen Dateien sind unter [[examples/filter|https://github.com/Carbon4PUR/mapping-dev/tree/master/examples/filter]] zu finden.
+
+
+Das Ergebnis kann direkt online aufgerufen werden: https://Carbon4PUR.github.io/mapping-dev/examples/filter/index.html
+
 
 # Filtern
 Häufig ist es interessant, dem Nutzer interaktive Möglichkeiten zu geben, die angezeigten Daten anzupassen. In der Hauptdatei sind hier jede Menge Möglichkeiten gezeigt, z.B. Punkte nach Abstand zu gruppieren, aggregierte Ergebnisse zu berechnen, nur Teile der Punkte anzuzeigen etc.
