@@ -10,3 +10,11 @@
 [[Linien bzw. Pipelines]]
 
 [[Umwandeln von csv-Daten]]
+
+## Kurze Anleitung zum Programmieren
+
+[[VSCode und git]]
+
+## Weiterführende Programmierung
+
+[[Filtern, interaktive Funktionen]]
